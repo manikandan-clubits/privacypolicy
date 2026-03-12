@@ -1,0 +1,2 @@
+# privacypolicy
+resident privacy policy
